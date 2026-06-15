@@ -1,0 +1,41 @@
+amfi_code,scheme_name,fund_house,category,return_3yr_pct,sharpe_ratio,alpha,expense_ratio_pct,max_drawdown_pct,composite_score
+100028,Franklin MF ELSS Fund Direct Growth,Franklin MF,ELSS,32.95,1.27,19.45,1.23,-12.42,88.4
+100036,Mirae MF ELSS Fund Direct Growth,Mirae MF,ELSS,27.66,1.279,14.16,0.68,-16.91,87.9
+100013,Axis MF Liquid Fund Direct Growth,Axis MF,Liquid,29.91,0.812,16.41,0.5,-22.66,85.9
+100018,Franklin MF Small Cap Fund Direct Growth,Franklin MF,Small Cap,28.39,1.084,14.89,0.92,-19.94,84.6
+100010,SBI MF Small Cap Fund Direct Growth,SBI MF,Small Cap,22.5,0.782,9.0,0.14,-20.37,83.8
+100000,SBI MF Large Cap Fund Direct Growth,SBI MF,Large Cap,22.12,1.361,8.62,0.81,-11.61,82.4
+100020,SBI MF ELSS Fund Direct Growth,SBI MF,ELSS,18.8,1.2,5.3,1.26,-10.22,72.2
+100022,ICICI Pru MF Flexi Cap Fund Direct Growth,ICICI Pru MF,Flexi Cap,17.94,1.116,4.44,0.66,-14.13,71.9
+100011,HDFC MF Hybrid Fund Direct Growth,HDFC MF,Hybrid,22.28,0.865,8.78,1.94,-18.26,69.9
+100031,HDFC MF Index Fund Direct Growth,HDFC MF,Index,18.16,0.574,4.66,0.42,-30.16,67.0
+100033,Axis MF Mid Cap Fund Direct Growth,Axis MF,Mid Cap,19.43,0.709,5.93,1.9,-10.4,66.5
+100014,Kotak MF Flexi Cap Fund Direct Growth,Kotak MF,Flexi Cap,22.0,0.403,8.5,0.45,-37.08,66.4
+100012,ICICI Pru MF ELSS Fund Direct Growth,ICICI Pru MF,ELSS,24.3,0.544,10.8,1.68,-31.58,66.0
+100034,Kotak MF Small Cap Fund Direct Growth,Kotak MF,Small Cap,26.63,0.511,13.13,1.93,-25.06,66.0
+100038,Franklin MF Flexi Cap Fund Direct Growth,Franklin MF,Flexi Cap,18.0,0.99,4.5,1.4,-23.45,64.2
+100037,DSP MF Liquid Fund Direct Growth,DSP MF,Liquid,18.89,0.231,5.39,0.29,-30.55,63.8
+100026,Mirae MF Small Cap Fund Direct Growth,Mirae MF,Small Cap,15.69,0.332,2.19,0.48,-20.01,59.9
+100006,Mirae MF Flexi Cap Fund Direct Growth,Mirae MF,Flexi Cap,13.98,0.447,0.48,0.21,-33.62,56.4
+100002,ICICI Pru MF Small Cap Fund Direct Growth,ICICI Pru MF,Small Cap,15.31,0.676,1.81,1.49,-25.21,54.0
+100008,Franklin MF Large Cap Fund Direct Growth,Franklin MF,Large Cap,12.66,0.538,-0.84,1.24,-12.22,51.8
+100001,HDFC MF Mid Cap Fund Direct Growth,HDFC MF,Mid Cap,13.22,0.721,-0.28,1.91,-24.49,49.8
+100039,UTI MF Index Fund Direct Growth,UTI MF,Index,15.38,0.32,1.88,0.94,-46.38,48.6
+100004,Kotak MF ELSS Fund Direct Growth,Kotak MF,ELSS,4.31,0.186,-9.19,0.4,-30.16,43.8
+100035,Nippon MF Hybrid Fund Direct Growth,Nippon MF,Hybrid,5.87,0.659,-7.63,1.64,-32.33,43.6
+100027,DSP MF Hybrid Fund Direct Growth,DSP MF,Hybrid,3.64,0.375,-9.86,1.08,-17.53,42.1
+100007,DSP MF Index Fund Direct Growth,DSP MF,Index,14.38,0.253,0.88,1.75,-33.55,41.8
+100016,Mirae MF Large Cap Fund Direct Growth,Mirae MF,Large Cap,7.81,0.173,-5.69,0.68,-38.69,41.2
+100015,Nippon MF Index Fund Direct Growth,Nippon MF,Index,2.42,0.318,-11.08,0.45,-40.07,37.9
+100029,UTI MF Liquid Fund Direct Growth,UTI MF,Liquid,-5.07,-0.223,-18.57,0.19,-45.55,33.8
+100005,Nippon MF Liquid Fund Direct Growth,Nippon MF,Liquid,-5.63,-0.179,-19.13,0.4,-41.69,31.9
+100009,UTI MF Mid Cap Fund Direct Growth,UTI MF,Mid Cap,4.04,-0.298,-9.46,1.45,-25.59,31.0
+100023,Axis MF Index Fund Direct Growth,Axis MF,Index,-3.01,-0.205,-16.51,0.8,-39.28,30.4
+100025,Nippon MF Mid Cap Fund Direct Growth,Nippon MF,Mid Cap,4.63,-0.306,-8.87,1.59,-37.53,29.6
+100024,Kotak MF Large Cap Fund Direct Growth,Kotak MF,Large Cap,-11.38,-0.615,-24.88,0.97,-32.36,19.1
+100021,HDFC MF Liquid Fund Direct Growth,HDFC MF,Liquid,-20.3,-0.592,-33.8,0.37,-55.75,18.8
+100003,Axis MF Hybrid Fund Direct Growth,Axis MF,Hybrid,-7.53,-0.607,-21.03,1.24,-45.88,18.7
+100019,UTI MF Hybrid Fund Direct Growth,UTI MF,Hybrid,-11.38,-0.748,-24.88,0.65,-70.37,17.5
+100032,ICICI Pru MF Large Cap Fund Direct Growth,ICICI Pru MF,Large Cap,-18.95,-1.197,-32.45,0.22,-58.34,17.4
+100017,DSP MF Mid Cap Fund Direct Growth,DSP MF,Mid Cap,-13.94,-0.401,-27.44,1.1,-60.52,14.6
+100030,SBI MF Flexi Cap Fund Direct Growth,SBI MF,Flexi Cap,-9.22,-1.004,-22.72,1.25,-49.73,14.5

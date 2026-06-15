@@ -1,0 +1,82 @@
+{
+ "cohort_chart.png": [
+  1934,
+  740
+ ],
+ "dashboard_page1.png": [
+  1280,
+  1000
+ ],
+ "dashboard_page2.png": [
+  1280,
+  1000
+ ],
+ "dashboard_page3.png": [
+  1280,
+  1000
+ ],
+ "dashboard_page4.png": [
+  1280,
+  1000
+ ],
+ "eda_aum_growth.png": [
+  1784,
+  883
+ ],
+ "eda_category_heatmap.png": [
+  1670,
+  732
+ ],
+ "eda_correlation_matrix.png": [
+  1283,
+  1032
+ ],
+ "eda_demographics.png": [
+  1691,
+  731
+ ],
+ "eda_folio_growth.png": [
+  1484,
+  732
+ ],
+ "eda_geo_distribution.png": [
+  1800,
+  731
+ ],
+ "eda_nav_trends.png": [
+  1778,
+  882
+ ],
+ "eda_sector_allocation.png": [
+  1151,
+  1184
+ ],
+ "eda_sip_trend.png": [
+  1778,
+  732
+ ],
+ "hhi_chart.png": [
+  1934,
+  883
+ ],
+ "perf_benchmark_comparison.png": [
+  1784,
+  882
+ ],
+ "perf_risk_return_scatter.png": [
+  1634,
+  1032
+ ],
+ "rolling_sharpe_chart.png": [
+  2083,
+  884
+ ],
+ "sip_continuity_chart.png": [
+  1750,
+  740
+ ],
+ "var_chart.png": [
+  1935,
+  1629
+ ]
+}

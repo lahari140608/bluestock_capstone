@@ -1,0 +1,41 @@
+amfi_code,scheme_name,fund_house,category,var_95_pct,cvar_95_pct,ann_return_pct,ann_std_pct,sharpe_ratio,n_days
+100021,HDFC MF Liquid Fund Direct Growth,HDFC MF,Liquid,-3.1106,-3.8881,-11.01,29.6,-0.592,1149
+100012,ICICI Pru MF ELSS Fund Direct Growth,ICICI Pru MF,ELSS,-3.0773,-3.9523,22.96,30.21,0.545,1149
+100007,DSP MF Index Fund Direct Growth,DSP MF,Index,-3.0227,-3.6646,13.76,28.65,0.254,1149
+100039,UTI MF Index Fund Direct Growth,UTI MF,Index,-3.0034,-3.8992,16.36,30.76,0.32,1149
+100014,Kotak MF Flexi Cap Fund Direct Growth,Kotak MF,Flexi Cap,-2.9806,-3.9076,18.87,30.65,0.404,1149
+100037,DSP MF Liquid Fund Direct Growth,DSP MF,Liquid,-2.9205,-3.6891,12.98,28.04,0.231,1149
+100031,HDFC MF Index Fund Direct Growth,HDFC MF,Index,-2.9169,-3.6248,23.54,29.67,0.574,1149
+100017,DSP MF Mid Cap Fund Direct Growth,DSP MF,Mid Cap,-2.8549,-3.5763,-4.23,26.76,-0.401,1149
+100016,Mirae MF Large Cap Fund Direct Growth,Mirae MF,Large Cap,-2.8291,-3.4733,11.45,28.6,0.173,1149
+100035,Nippon MF Hybrid Fund Direct Growth,Nippon MF,Hybrid,-2.8014,-3.547,25.08,28.18,0.659,1149
+100015,Nippon MF Index Fund Direct Growth,Nippon MF,Index,-2.7802,-3.4666,14.98,26.61,0.319,1149
+100019,UTI MF Hybrid Fund Direct Growth,UTI MF,Hybrid,-2.7111,-3.4301,-13.18,26.31,-0.748,1149
+100029,UTI MF Liquid Fund Direct Growth,UTI MF,Liquid,-2.6166,-3.2685,0.87,25.26,-0.223,1149
+100005,Nippon MF Liquid Fund Direct Growth,Nippon MF,Liquid,-2.5745,-3.2368,1.89,25.73,-0.179,1149
+100001,HDFC MF Mid Cap Fund Direct Growth,HDFC MF,Mid Cap,-2.4628,-3.1416,24.23,24.59,0.721,1149
+100006,Mirae MF Flexi Cap Fund Direct Growth,Mirae MF,Flexi Cap,-2.3369,-2.9306,16.7,22.79,0.448,1149
+100038,Franklin MF Flexi Cap Fund Direct Growth,Franklin MF,Flexi Cap,-2.3188,-2.922,28.55,22.26,0.991,1149
+100025,Nippon MF Mid Cap Fund Direct Growth,Nippon MF,Mid Cap,-2.3049,-2.7739,-0.14,21.65,-0.307,1149
+100023,Axis MF Index Fund Direct Growth,Axis MF,Index,-2.164,-2.6757,2.27,20.6,-0.205,1149
+100004,Kotak MF ELSS Fund Direct Growth,Kotak MF,ELSS,-2.1238,-2.6896,10.41,21.08,0.186,1149
+100018,Franklin MF Small Cap Fund Direct Growth,Franklin MF,Small Cap,-2.1084,-2.7429,30.4,22.03,1.085,1149
+100002,ICICI Pru MF Small Cap Fund Direct Growth,ICICI Pru MF,Small Cap,-2.1076,-2.6621,20.82,21.18,0.676,1149
+100032,ICICI Pru MF Large Cap Fund Direct Growth,ICICI Pru MF,Large Cap,-1.9873,-2.3864,-14.96,17.93,-1.197,1149
+100010,SBI MF Small Cap Fund Direct Growth,SBI MF,Small Cap,-1.8839,-2.4169,21.34,18.96,0.782,1149
+100034,Kotak MF Small Cap Fund Direct Growth,Kotak MF,Small Cap,-1.8336,-2.3273,15.81,18.2,0.511,1149
+100026,Mirae MF Small Cap Fund Direct Growth,Mirae MF,Small Cap,-1.7662,-2.3319,12.49,18.04,0.332,1149
+100003,Axis MF Hybrid Fund Direct Growth,Axis MF,Hybrid,-1.7135,-2.0747,-2.88,15.45,-0.607,1149
+100013,Axis MF Liquid Fund Direct Growth,Axis MF,Liquid,-1.6538,-2.2462,20.67,17.45,0.812,1149
+100036,Mirae MF ELSS Fund Direct Growth,Mirae MF,ELSS,-1.6241,-2.0358,27.91,16.73,1.28,1149
+100030,SBI MF Flexi Cap Fund Direct Growth,SBI MF,Flexi Cap,-1.5512,-2.0078,-8.46,14.9,-1.004,1149
+100011,HDFC MF Hybrid Fund Direct Growth,HDFC MF,Hybrid,-1.5068,-1.91,19.86,15.44,0.865,1149
+100009,UTI MF Mid Cap Fund Direct Growth,UTI MF,Mid Cap,-1.4487,-1.94,2.13,14.64,-0.298,1149
+100028,Franklin MF ELSS Fund Direct Growth,Franklin MF,ELSS,-1.426,-1.8988,26.56,15.79,1.27,1149
+100024,Kotak MF Large Cap Fund Direct Growth,Kotak MF,Large Cap,-1.3293,-1.6637,-1.55,13.09,-0.615,1149
+100022,ICICI Pru MF Flexi Cap Fund Direct Growth,ICICI Pru MF,Flexi Cap,-1.3193,-1.6852,22.29,14.14,1.116,1149
+100008,Franklin MF Large Cap Fund Direct Growth,Franklin MF,Large Cap,-1.0886,-1.406,12.49,11.13,0.538,1149
+100000,SBI MF Large Cap Fund Direct Growth,SBI MF,Large Cap,-1.017,-1.2917,21.14,10.75,1.362,1149
+100027,DSP MF Hybrid Fund Direct Growth,DSP MF,Hybrid,-0.999,-1.2313,10.17,9.8,0.375,1149
+100020,SBI MF ELSS Fund Direct Growth,SBI MF,ELSS,-0.9771,-1.2083,18.73,10.18,1.201,1149
+100033,Axis MF Mid Cap Fund Direct Growth,Axis MF,Mid Cap,-0.9366,-1.2173,13.4,9.72,0.71,1149

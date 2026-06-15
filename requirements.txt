@@ -7,3 +7,4 @@ sqlalchemy>=2.0.0
 requests>=2.31.0
 jupyter>=1.0.0
 ipykernel>=6.23.0
+pbix-mcp>=0.9.0

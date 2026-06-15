@@ -1,0 +1,41 @@
+amfi_code,fund_house,scheme_name,category,risk_category,expense_ratio_pct,benchmark
+100000,SBI MF,SBI MF Large Cap Fund Direct Growth,Large Cap,Moderate,0.81,Nifty 50
+100001,HDFC MF,HDFC MF Mid Cap Fund Direct Growth,Mid Cap,High,1.91,Nifty 100
+100002,ICICI Pru MF,ICICI Pru MF Small Cap Fund Direct Growth,Small Cap,Very High,1.49,Nifty Midcap 150
+100003,Axis MF,Axis MF Hybrid Fund Direct Growth,Hybrid,Moderate,1.24,BSE SmallCap
+100004,Kotak MF,Kotak MF ELSS Fund Direct Growth,ELSS,Moderate,0.4,CRISIL Liquid
+100005,Nippon MF,Nippon MF Liquid Fund Direct Growth,Liquid,Low,0.4,Nifty 50
+100006,Mirae MF,Mirae MF Flexi Cap Fund Direct Growth,Flexi Cap,High,0.21,Nifty 100
+100007,DSP MF,DSP MF Index Fund Direct Growth,Index,Low,1.75,Nifty Midcap 150
+100008,Franklin MF,Franklin MF Large Cap Fund Direct Growth,Large Cap,Moderate,1.24,BSE SmallCap
+100009,UTI MF,UTI MF Mid Cap Fund Direct Growth,Mid Cap,High,1.45,CRISIL Liquid
+100010,SBI MF,SBI MF Small Cap Fund Direct Growth,Small Cap,Very High,0.14,Nifty 50
+100011,HDFC MF,HDFC MF Hybrid Fund Direct Growth,Hybrid,Moderate,1.94,Nifty 100
+100012,ICICI Pru MF,ICICI Pru MF ELSS Fund Direct Growth,ELSS,Moderate,1.68,Nifty Midcap 150
+100013,Axis MF,Axis MF Liquid Fund Direct Growth,Liquid,Low,0.5,BSE SmallCap
+100014,Kotak MF,Kotak MF Flexi Cap Fund Direct Growth,Flexi Cap,High,0.45,CRISIL Liquid
+100015,Nippon MF,Nippon MF Index Fund Direct Growth,Index,Low,0.45,Nifty 50
+100016,Mirae MF,Mirae MF Large Cap Fund Direct Growth,Large Cap,Moderate,0.68,Nifty 100
+100017,DSP MF,DSP MF Mid Cap Fund Direct Growth,Mid Cap,High,1.1,Nifty Midcap 150
+100018,Franklin MF,Franklin MF Small Cap Fund Direct Growth,Small Cap,Very High,0.92,BSE SmallCap
+100019,UTI MF,UTI MF Hybrid Fund Direct Growth,Hybrid,Moderate,0.65,CRISIL Liquid
+100020,SBI MF,SBI MF ELSS Fund Direct Growth,ELSS,Moderate,1.26,Nifty 50
+100021,HDFC MF,HDFC MF Liquid Fund Direct Growth,Liquid,Low,0.37,Nifty 100
+100022,ICICI Pru MF,ICICI Pru MF Flexi Cap Fund Direct Growth,Flexi Cap,High,0.66,Nifty Midcap 150
+100023,Axis MF,Axis MF Index Fund Direct Growth,Index,Low,0.8,BSE SmallCap
+100024,Kotak MF,Kotak MF Large Cap Fund Direct Growth,Large Cap,Moderate,0.97,CRISIL Liquid
+100025,Nippon MF,Nippon MF Mid Cap Fund Direct Growth,Mid Cap,High,1.59,Nifty 50
+100026,Mirae MF,Mirae MF Small Cap Fund Direct Growth,Small Cap,Very High,0.48,Nifty 100
+100027,DSP MF,DSP MF Hybrid Fund Direct Growth,Hybrid,Moderate,1.08,Nifty Midcap 150
+100028,Franklin MF,Franklin MF ELSS Fund Direct Growth,ELSS,Moderate,1.23,BSE SmallCap
+100029,UTI MF,UTI MF Liquid Fund Direct Growth,Liquid,Low,0.19,CRISIL Liquid
+100030,SBI MF,SBI MF Flexi Cap Fund Direct Growth,Flexi Cap,High,1.25,Nifty 50
+100031,HDFC MF,HDFC MF Index Fund Direct Growth,Index,Low,0.42,Nifty 100
+100032,ICICI Pru MF,ICICI Pru MF Large Cap Fund Direct Growth,Large Cap,Moderate,0.22,Nifty Midcap 150
+100033,Axis MF,Axis MF Mid Cap Fund Direct Growth,Mid Cap,High,1.9,BSE SmallCap
+100034,Kotak MF,Kotak MF Small Cap Fund Direct Growth,Small Cap,Very High,1.93,CRISIL Liquid
+100035,Nippon MF,Nippon MF Hybrid Fund Direct Growth,Hybrid,Moderate,1.64,Nifty 50
+100036,Mirae MF,Mirae MF ELSS Fund Direct Growth,ELSS,Moderate,0.68,Nifty 100
+100037,DSP MF,DSP MF Liquid Fund Direct Growth,Liquid,Low,0.29,Nifty Midcap 150
+100038,Franklin MF,Franklin MF Flexi Cap Fund Direct Growth,Flexi Cap,High,1.4,BSE SmallCap
+100039,UTI MF,UTI MF Index Fund Direct Growth,Index,Low,0.94,CRISIL Liquid
